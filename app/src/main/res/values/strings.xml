@@ -1,26 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">매장문 열기</string>
-    <string name="status_idle">시작하려면 \'매장문 열기\' 버튼을 누르세요.</string>
-    <string name="status_loading">페이지 로딩 중…</string>
-    <string name="status_login">로그인 중…</string>
-    <string name="status_otp">인증코드 입력 대기 중…</string>
-    <string name="status_otp_submit">인증코드 제출 중…</string>
-    <string name="status_dashboard">대시보드 로딩 중…</string>
-    <string name="status_open_menu">사용자 메뉴 여는 중…</string>
-    <string name="status_click_door_menu">\'매장문 열기\' 메뉴 클릭 중…</string>
-    <string name="status_select_door">출입문 선택 대기 중…</string>
-    <string name="status_submit_door">출입문 열기 요청 중…</string>
-    <string name="status_done">출입문이 열렸습니다.</string>
-    <string name="status_error">오류가 발생했습니다: %1$s</string>
-    <string name="open_door">매장문 열기</string>
-    <string name="restart">처음부터 다시</string>
-    <string name="otp_dialog_title">인증코드 입력</string>
-    <string name="otp_dialog_message">SMS/이메일로 받은 인증코드를 입력하세요.</string>
-    <string name="door_dialog_title">출입문 선택</string>
-    <string name="door_dialog_message">열고자 하는 출입문을 선택하세요.</string>
-    <string name="ok">확인</string>
+    <string name="app_name">내 위치 지도</string>
+    <string name="status_locating">현재 위치를 확인하는 중…</string>
+    <string name="status_located">현재 위치를 표시했습니다.</string>
+    <string name="status_permission_denied">위치 권한이 없어 현재 위치를 표시할 수 없습니다.</string>
+    <string name="move_to_current_location">현재 위치로 이동</string>
+    <string name="permission_rationale_title">위치 권한 필요</string>
+    <string name="permission_rationale_message">지도에 현재 위치를 표시하려면 위치 권한이 필요합니다. 설정에서 권한을 허용해주세요.</string>
+    <string name="open_settings">설정 열기</string>
     <string name="cancel">취소</string>
-    <string name="door1">출입문1</string>
-    <string name="door2">출입문2</string>
 </resources>
